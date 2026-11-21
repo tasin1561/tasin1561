@@ -27,17 +27,19 @@
 
 ## 👋 About me
 
-I'm a full-stack developer, **data & business analyst** and founder based in **Dhaka, Bangladesh**. I founded **Solustation**, the tech company that designs, builds, hosts and automates every platform across my group of businesses. I'm **co-owner & CEO of BetaBroad**, the company behind **[Delivro](https://delivro.app)**. I'm also the lead developer and system architect of the **CosmicTRD ecosystem** (12+ live production platforms) and of **[Skydrop](https://skydrop.online)**, a cross-border Bangladesh ⇄ India courier platform.
+I'm a full-stack developer, **data & business analyst** and founder based in **Dhaka, Bangladesh**. I founded **[Solustation](https://solustation.site)**, the tech company that designs, builds, hosts and automates every platform across my group of businesses. I'm **co-owner & CEO of BetaBroad**, the company behind **[Delivro](https://delivro.app)**. I'm also the lead developer and system architect of the **CosmicTRD ecosystem** (12+ live production platforms) and of **[Skydrop](https://skydrop.global)**, a cross-border Bangladesh ⇄ India courier platform.
 
 Alongside the engineering, I work across **data analysis & business intelligence, ETL / data pipelines, accounting, and performance marketing**. I'm the **founder of [Menev](https://menev.store)**, my men's fashion brand, and I study **BSc in Data Science** at United International University (UIU).
 
 **Highlights**
 
-- 🛰️ Founder of **Solustation** — one tech company powering every venture in the group
+- 🛰️ Founder of **[Solustation](https://solustation.site)** — one tech company powering every venture in the group
+- 🧾 Built the **Solustation Portal** — clients, invoicing, costs and profit & loss for the group, run from a phone
 - 👔 Founder of **[Menev](https://menev.store)** (2023) — my men's fashion brand, run end-to-end
 - 📊 **Data & business analyst** — BI, ETL pipelines, P&L, valuation and forecasting across the CosmicTRD business
 - 🧭 Co-owner & CEO of **BetaBroad** — launching **Delivro**, server-side ad tracking for Bangladeshi sellers
 - 🏗️ Architected & shipped **12+ CosmicTRD production platforms** end-to-end — solo
+- 🏭 Shipped **CosmicTRD WMS** — a warehouse portal for the China and Bangladesh teams, with role-based access
 - 🚚 **Skydrop:** 5 live apps on a Turborepo monorepo — **~113k lines of TypeScript**, COD wallet & remittance ledger, Delhivery integration
 - 🗄️ A **180+ table** relational schema used daily by a **16-member operations team**
 - 💱 **Multi-currency** commerce (6 currencies) with wallets, escrow & payment-gateway integrations
@@ -58,6 +60,9 @@ I ship complete, production-grade systems fast — combining solid Python fundam
 
 **Solustation** is my own technology company — one line, every venture a station. It builds and runs the websites, apps and automation for the businesses in my group, and offers the same to clients: **tech consulting, business automation, product builds and microservices.**
 
+- 🌐 **[solustation.site](https://solustation.site)** — the company site, with a lead desk behind it
+- 🧾 **Solustation Portal** — my back office: clients, invoices with private links and QR codes, payments, monthly costs, profit & loss, leads and domain renewals. Custom PHP + MySQL, PDF invoices generated on the server, and a built-in assistant that prepares the work and waits for my confirmation.
+
 Everything below is built and powered by Solustation.
 
 ---
@@ -66,7 +71,8 @@ Everything below is built and powered by Solustation.
 
 | Product | What it is | My role |
 | :-- | :-- | :-- |
-| 🚚 **[skydrop.online](https://skydrop.online)** | Cross-border courier & COD fulfillment, Bangladesh ⇄ India — landing, public tracking, seller app, white-label reseller portal & staff console | Lead Developer & System Architect |
+| 🚚 **[skydrop.global](https://skydrop.global)** | Cross-border courier & COD fulfillment, Bangladesh ⇄ India — landing, public tracking, client app, member-store portal, associate portal & staff console | Lead Developer & System Architect |
+| 🛍️ **Skydrop Retail** *(in development)* | Cross-border store — shop Indian marketplaces from Bangladesh, delivered to the door by Skydrop. Next.js + Laravel, Android & iOS apps planned | Builder · Solustation |
 | 📡 **[delivro.app](https://delivro.app)** | Server-side tracking SaaS for Bangladeshi sellers — Meta & TikTok Conversions API, server-side GA4, Purchase-on-delivery via courier status | Co-owner & CEO, BetaBroad · builder |
 | 📍 **[address.solustation.site](https://address.solustation.site)** | Indian address validation API — scores deliverability and fills missing pincode, post office, district (ML + maps + Claude API) | Founder |
 | 🌿 **[roastedherbs.store](https://roastedherbs.store)** | My herbal-tea brand — custom PHP store with a multilingual (EN / বাংলা / हिन्दी) COD landing page | Founder |
@@ -100,7 +106,8 @@ Data analysis is the other half of what I do. At Cosmic Trading I own **data ana
 | Platform | What it is |
 | :-- | :-- |
 | 🛒 **[cosmictrd.io](https://cosmictrd.io)** | Customer portal — orders, multi-currency wallet, payments & tracking |
-| 🌏 **[chinawholesale.com.bd](https://chinawholesale.com.bd)** | Next.js B2B wholesale platform with 1688 / OTCommerce sourcing |
+| 🏭 **[wms.cosmictrd.io](https://wms.cosmictrd.io)** | CosmicTRD WMS — warehouse portal for China & Bangladesh inbound, outbound, QC and accounts, with role-based access, Lite / Full modes and a built-in assistant |
+| 🌏 **ChinaWholesale** *(relaunching as chinawholesale.global)* | Next.js B2B wholesale storefront with 1688 sourcing — rebuilt from scratch, linked to the cosmictrd.io order pipeline |
 | 📦 **[dropship.cosmictrd.com](https://dropship.cosmictrd.com)** | Full dropshipping platform with Shopify / WooCommerce integration |
 | 🎒 **[cosmicbags.com.bd](https://cosmicbags.com.bd)** | WordPress / WooCommerce bags store — built it; _COO & Business Development_ |
 | 🏛️ **[formation.cosmictrd.com](https://formation.cosmictrd.com)** | US LLC / UK LTD business-formation service |
@@ -116,6 +123,7 @@ Data analysis is the other half of what I do. At Cosmic Trading I own **data ana
 ## 🤖 AI & automation builds
 
 - **Jarvis** — my personal AI assistant on WhatsApp: reminders, notes, calendar and Bangla voice calls, with a web dashboard. Node, Claude API, ElevenLabs.
+- **Portal assistants** — assistants built into the Solustation Portal and CosmicTRD WMS: they answer from live data, respect each user's permissions, and change something only after a confirm.
 - **Faceless video factory** — automated short-form video pipeline: AI video generation, TTS voice-over, a Flask dashboard and a Telegram control bot.
 - **Offline AI chat app** — on-device LLM chat for Android & iOS (Flutter + llama.cpp), no internet after the model downloads. *In development.*
 - **Event & trip platform** — enrollment, part-payments (bKash / Nagad / Rocket / card), seat pairing and admin money tracking; ran a 4-day group trip and the UIU Data Science Foundation Day event.
@@ -129,6 +137,7 @@ Currently pursuing a **BSc in Data Science @ UIU**.
 | Project | What it is |
 | :-- | :-- |
 | 📍 **Address validation ML** | Indian address deliverability model trained on courier RTO data — DVC pipelines, Feast feature store, River online learning |
+| 🧒 **Curio** *(HCI research project)* | Age-appropriate bilingual (Bangla / English) AI learning assistant for children aged 10–12, built around a child-safety gateway that screens every request and reply |
 | 🛵 **DhakaDrive AI** *(capstone / thesis)* | Sensor-fused decision model (braking, lane change, speed) for autonomous driving in Dhaka's mixed traffic — dual Raspberry Pi camera rig + proximity sensors, imitation learning |
 
 Beyond modeling, I work hands-on with **SQL (MySQL/MariaDB)** and **ETL / data pipelines** — extracting, transforming, and managing data end-to-end, and turning it into reporting and business intelligence.
@@ -188,7 +197,7 @@ I don't just build the product — I help run the business behind it.
 2020  ──  Joined Cosmic Trading
 2023  ──  Founded Menev (menev.store)
 2024  ──  Architected & shipped the full CosmicTRD ecosystem
-2026  ──  Founded Solustation · CEO of BetaBroad (Delivro) · launched Skydrop
+2026  ──  Founded Solustation · CEO of BetaBroad (Delivro) · launched Skydrop · shipped CosmicTRD WMS
 Now   ──  BSc in Data Science @ UIU  ·  scaling the group  ·  shipping daily
 ```
 

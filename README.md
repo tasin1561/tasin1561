@@ -203,6 +203,8 @@ Now   ──  BSc in Data Science @ UIU  ·  scaling the group  ·  shipping dai
 - 🎓 **BSc in Data Science** — United International University (UIU), Dhaka
 - 🗣️ **IELTS 6.5 / 9**
 - 🌐 **Languages:** Bangla (native) · English (professional)
+- 🎖️ **Cadet Sergeant**, Bangladesh National Cadet Corps (BNCC), 2015–2019
+- 🌱 **President**, Environment Club, Adamjee Cantonment Public School, 2017–2020
 
 ---
 

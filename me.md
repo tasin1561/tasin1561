@@ -22,7 +22,7 @@ What sets my work apart isn't a single language or framework — it's the abilit
 ## What I do
 
 ### 🧑‍💻 Engineering
-I build full-stack web platforms end-to-end — **UI/UX design, frontend, backend, database design, payment integrations, courier integrations, web-app security & hardening, and QA testing.** My core language is **Python**, but I work comfortably across **JavaScript/TypeScript, PHP, React, Next.js, Node.js, Laravel and SQL**, supported by a modern **AI-augmented workflow** that lets me move fast and ship confidently in any stack.
+I build full-stack web platforms end-to-end — **UI/UX design, frontend, backend, database design, payment integrations, courier integrations, web-app security & hardening, and QA testing.** Everything I build is vibe coded: I design the architecture, data model and business rules, build with **AI-assisted development** in **Python, PHP and SQL**, then test and run each system in production myself.
 
 ### 📊 Data Analysis & Business Intelligence
 As business analyst at Cosmic Corporation (2023–2025) I handled **data analysis and business intelligence** — building **ETL / data pipelines**, working with **SQL (MySQL / MariaDB)**, and turning raw operational data into reporting and decisions the business runs on.
@@ -104,7 +104,7 @@ I also work hands-on with the data-engineering side: **SQL (MySQL / MariaDB)** a
 
 ## 🛠️ Skills
 
-**Languages:** Python (primary), JavaScript, TypeScript, PHP, SQL
+**Languages:** Python, PHP, SQL
 **Frontend:** React, Next.js, Tailwind CSS, HTML/CSS, Flutter
 **Design:** UI/UX design, responsive & mobile-first interfaces, motion design
 **Backend:** Node.js, Laravel, REST APIs, webhooks, Turborepo monorepos
@@ -138,6 +138,8 @@ I also work hands-on with the data-engineering side: **SQL (MySQL / MariaDB)** a
 - **BSc in Data Science** — United International University (UIU), Dhaka
 - **IELTS:** 6.5 / 9
 - **Languages:** Bangla (native), English (professional)
+- **Cadet Sergeant**, Bangladesh National Cadet Corps (BNCC), 2015–2019
+- **President**, Environment Club, Adamjee Cantonment Public School, 2017–2020
 
 ---
 

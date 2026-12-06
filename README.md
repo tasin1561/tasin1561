@@ -168,7 +168,7 @@ Everything I build is **vibe coded**: I design the architecture, the data model 
 
 ## 💼 Beyond the code
 
-I don't just build the product — I help run the business behind it.
+I don't just build the product — I help run the business behind it. All of it part-time, alongside my studies.
 
 - 🛰️ **Founder** — Solustation, the tech company behind my group of businesses
 - 🧭 **Co-owner & CEO** — BetaBroad (Delivro)
@@ -187,8 +187,8 @@ I don't just build the product — I help run the business behind it.
 
 ```text
 2018  ──  Started coding — Android apps, logic & UI/UX
-2020  ──  Joined Cosmic Trading
-2023  ──  Founded Menev (menev.store)
+2020  ──  Joined Cosmic Trading (part-time, alongside my studies)
+2023  ──  Founded Menev (menev.store) · HR, accounts & Meta ads at Cosmic
 2024  ──  Architected & shipped the full CosmicTRD ecosystem
 2026  ──  Founded Solustation · CEO of BetaBroad (Delivro) · launched Skydrop · shipped CosmicTRD WMS
 Now   ──  BSc in Data Science @ UIU  ·  scaling the group  ·  shipping daily

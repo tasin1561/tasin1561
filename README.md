@@ -7,10 +7,10 @@
 <!-- ============================  HERO BANNER  ============================ -->
 <div align="center">
 
-<img width="100%" src="./assets/header.svg" alt="Syed Talha Islam — Founder of Solustation &amp; Menev · CEO of BetaBroad · Full-Stack Developer &amp; Data Analyst" />
+<img width="100%" src="./assets/header.svg" alt="Syed Talha Islam — Founder of Solustation · Co-founder of Menev · CEO of BetaBroad · System Architect" />
 
 <!-- ============================  TYPING LINE  =========================== -->
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1100&color=E85D2A&center=true&vCenter=true&width=820&height=48&lines=Founder%2C+Solustation+%C2%B7+System+Architect;CosmicTRD+%C2%B7+Skydrop+%C2%B7+Delivro;Founder+of+Solustation+%E2%80%94+the+tech+behind+the+group;Founder+of+Menev+%E2%80%94+men%27s+fashion+brand;Data+%26+Business+Analyst+%C2%B7+BI%2C+ETL%2C+forecasting;Co-owner+%26+CEO+of+BetaBroad+%C2%B7+building+Delivro;Lead+architect+of+CosmicTRD+%26+Skydrop;Data+Science+%40+United+International+University;AI-augmented+development+%E2%80%94+shipping+fast" alt="What I do" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1100&color=E85D2A&center=true&vCenter=true&width=820&height=48&lines=Founder%2C+Solustation+%C2%B7+System+Architect;CosmicTRD+%C2%B7+Skydrop+%C2%B7+Delivro;Founder+of+Solustation+%E2%80%94+the+tech+behind+the+group;Co-founder+of+Menev+%E2%80%94+men%27s+fashion+brand;Data+%26+Business+Analyst+%C2%B7+BI%2C+ETL%2C+forecasting;Co-owner+%26+CEO+of+BetaBroad+%C2%B7+building+Delivro;Lead+architect+of+CosmicTRD+%26+Skydrop;Data+Science+%40+United+International+University;AI-augmented+development+%E2%80%94+shipping+fast" alt="What I do" />
 
 <!-- ============================  QUICK BADGES  ========================== -->
 <p>
@@ -32,13 +32,13 @@ Cross-border commerce breaks at the seams: payments, couriers, stock and ad trac
 
 I'm a founder and **system architect** based in **Dhaka, Bangladesh**, and everything I build is vibe coded: I design the architecture, data model and business rules, build with AI-assisted development, then test and run each system in production myself. I founded **[Solustation](https://solustation.site)**, the tech company that designs, builds, hosts and automates every platform across my group of businesses. I'm **co-owner & CEO of BetaBroad**, the company behind **[Delivro](https://delivro.app)**. I'm also the lead developer and system architect of the **CosmicTRD ecosystem** (12+ live production platforms) and of **[Skydrop](https://skydrop.global)**, a cross-border Bangladesh ⇄ India courier platform.
 
-Alongside the engineering, I work across **data analysis & business intelligence, ETL / data pipelines, accounting, and performance marketing**. I'm the **founder of [Menev](https://menev.store)**, my men's fashion brand, and I study **BSc in Data Science** at United International University (UIU).
+Alongside the engineering, I work across **data analysis & business intelligence, ETL / data pipelines, accounting, and performance marketing**. I'm the **co-founder of [Menev](https://menev.store)**, my men's fashion brand, and I study **BSc in Data Science** at United International University (UIU).
 
 **Highlights**
 
 - 🛰️ Founder of **[Solustation](https://solustation.site)** — one tech company powering every venture in the group
 - 🧾 Built the **Solustation Portal** — clients, invoicing, costs and profit & loss for the group, run from a phone
-- 👔 Founder of **[Menev](https://menev.store)** (2023) — my men's fashion brand, run end-to-end
+- 👔 Co-founder of **[Menev](https://menev.store)** (2023) — my men's fashion brand, run end-to-end
 - 📊 **Data & business analyst** — BI, ETL pipelines, P&L, valuation and forecasting across the CosmicTRD business
 - 🧭 Co-owner & CEO of **BetaBroad** — launching **Delivro**, server-side ad tracking for Bangladeshi sellers
 - 🏗️ Architected & shipped **12+ CosmicTRD production platforms** end-to-end — solo
@@ -80,13 +80,13 @@ Everything below is built and powered by Solustation.
 | 📍 **[address.solustation.site](https://address.solustation.site)** | Indian address validation API — scores deliverability and fills missing pincode, post office, district (ML + maps + Claude API) | Founder |
 | 🌿 **[roastedherbs.store](https://roastedherbs.store)** | My herbal-tea brand — custom PHP store with a multilingual (EN / বাংলা / हिन्दी) COD landing page | Founder |
 | 👜 **[nureyza.store](https://nureyza.store)** | Pre-order fashion accessories brand — custom order-tracking site with advance payments & customer portal | Founder |
-| 👔 **[menev.store](https://menev.store)** | **My men's fashion brand** | **Founder** |
+| 👔 **[menev.store](https://menev.store)** | **My men's fashion brand** | **Co-founder** |
 
 ---
 
 ## 👔 Menev — my own brand
 
-In **2023** I founded **[Menev](https://menev.store)**, a men's fashion brand. From product to storefront to operations, it's mine end-to-end — and it's where I get to be both the builder and the business owner.
+In **2023** I co-founded **[Menev](https://menev.store)**, a men's fashion brand. From product to storefront to operations, it's mine end-to-end — and it's where I get to be both the builder and the business owner.
 
 ---
 
@@ -181,7 +181,7 @@ I don't just build the product — I help run the business behind it. All of it 
 - 🧮 **Accounts Manager** — Cosmic Corporation (2023–2025)
 - 🤝 **Human Resources** — hiring, onboarding and staff records at Cosmic Corporation (2023–2025)
 - 📣 **Digital Marketer (Meta Ads)** — Cosmic Bags (2023)
-- 🚀 **Founder** — Menev (2023), Roasted Herbs and Nureyza, run end-to-end
+- 🚀 **Founder** — Roasted Herbs and Nureyza, run end-to-end; co-founder of Menev (2023)
 
 ---
 
@@ -190,7 +190,7 @@ I don't just build the product — I help run the business behind it. All of it 
 ```text
 2018  ──  Started coding — Android apps, logic & UI/UX
 2020  ──  Joined Cosmic Trading (part-time, alongside my studies)
-2023  ──  Founded Menev (menev.store) · HR, accounts & Meta ads at Cosmic
+2023  ──  Co-founded Menev (menev.store) · HR, accounts & Meta ads at Cosmic
 2024  ──  Architected & shipped the full CosmicTRD ecosystem
 2026  ──  Founded Solustation · CEO of BetaBroad (Delivro) · launched Skydrop · shipped CosmicTRD WMS
 Now   ──  BSc in Data Science @ UIU  ·  scaling the group  ·  shipping daily

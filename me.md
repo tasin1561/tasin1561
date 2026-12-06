@@ -7,7 +7,7 @@
 
 ## Who I am
 
-I'm **Syed Talha Islam** — a full-stack developer, **data & business analyst** and founder from Dhaka. I founded **Solustation**, the technology company that builds and runs every platform across my group of businesses, and I'm **co-owner & CEO of BetaBroad**, the company behind **[Delivro](https://delivro.app)**. I'm the **lead developer and system architect of the CosmicTRD ecosystem** — 12+ live production platforms — and of **[Skydrop](https://skydrop.global)**, a cross-border Bangladesh ⇄ India courier platform. I'm also the **founder of Menev**, my men's fashion brand, and I'm pursuing a **BSc in Data Science** at United International University (UIU).
+I'm **Syed Talha Islam** — a system architect, **data & business analyst** and founder from Dhaka. I founded **Solustation**, the technology company that builds and runs every platform across my group of businesses, and I'm **co-owner & CEO of BetaBroad**, the company behind **[Delivro](https://delivro.app)**. I'm the **lead developer and system architect of the CosmicTRD ecosystem** — 12+ live production platforms — and of **[Skydrop](https://skydrop.global)**, a cross-border Bangladesh ⇄ India courier platform. I'm also the **co-founder of Menev**, my men's fashion brand, and I'm pursuing a **BSc in Data Science** at United International University (UIU).
 
 What sets my work apart isn't a single language or framework — it's the ability to take a business problem and ship a complete, production-grade system around it: the database, the backend, the frontend, the payments, the operations, and the marketing that drives it.
 
@@ -126,7 +126,7 @@ I also work hands-on with the data-engineering side: **SQL (MySQL / MariaDB)** a
 
 - **2018** — Started coding. Built Android apps and practiced logical programming and UI/UX design.
 - **2020** — Joined Cosmic Trading.
-- **2023** — Founded Menev (menev.store).
+- **2023** — Co-founded Menev (menev.store).
 - **2024–2025** — Architected and shipped the full CosmicTRD ecosystem; led operations at Cosmic Bags.
 - **2026** — Founded Solustation; became co-owner & CEO of BetaBroad (Delivro); launched Skydrop; started Roasted Herbs and Nureyza.
 - **Now** — Studying BSc in Data Science at UIU, scaling the group, and shipping daily.

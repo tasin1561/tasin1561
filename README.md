@@ -19,6 +19,12 @@
   <a href="https://wa.me/8801819912939"><img src="https://img.shields.io/badge/WhatsApp-%2B880%201819%20912939-25D366?style=flat-square&logo=whatsapp&logoColor=white" alt="WhatsApp" /></a>
   <img src="https://img.shields.io/badge/Dhaka,_Bangladesh-555555?style=flat-square&logo=googlemaps&logoColor=white" alt="Location" />
 </p>
+<p>
+  <a href="https://solustation.site"><img src="https://img.shields.io/badge/Solustation-solustation.site-E85D2A?style=flat-square" alt="Solustation website" /></a>
+  <a href="https://www.facebook.com/profile.php?id=61596911597412"><img src="https://img.shields.io/badge/Facebook-Solustation-1877F2?style=flat-square&logo=facebook&logoColor=white" alt="Solustation on Facebook" /></a>
+  <a href="https://x.com/solustation"><img src="https://img.shields.io/badge/X-@solustation-000000?style=flat-square&logo=x&logoColor=white" alt="Solustation on X" /></a>
+  <a href="https://www.youtube.com/@solustation"><img src="https://img.shields.io/badge/YouTube-@solustation-FF0000?style=flat-square&logo=youtube&logoColor=white" alt="Solustation on YouTube" /></a>
+</p>
 
 <img src="https://img.shields.io/badge/Open_to-Full--time%20%C2%B7%20Freelance%20%C2%B7%20Agency%20partnerships-E85D2A?style=flat-square" alt="Open to work" />
 

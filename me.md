@@ -25,7 +25,7 @@ What sets my work apart isn't a single language or framework — it's the abilit
 I build full-stack web platforms end-to-end — **UI/UX design, frontend, backend, database design, payment integrations, courier integrations, web-app security & hardening, and QA testing.** My core language is **Python**, but I work comfortably across **JavaScript/TypeScript, PHP, React, Next.js, Node.js, Laravel and SQL**, supported by a modern **AI-augmented workflow** that lets me move fast and ship confidently in any stack.
 
 ### 📊 Data Analysis & Business Intelligence
-At Cosmic Trading I handle **data analysis and business intelligence** — building **ETL / data pipelines**, working with **SQL (MySQL / MariaDB)**, and turning raw operational data into reporting and decisions that the business actually runs on.
+As business analyst at Cosmic Corporation (2023–2025) I handled **data analysis and business intelligence** — building **ETL / data pipelines**, working with **SQL (MySQL / MariaDB)**, and turning raw operational data into reporting and decisions the business runs on.
 
 ### 🤖 AI & Automation
 I build with the **Claude API** and LLM agents — personal assistants, content pipelines, address intelligence and merchant analytics — plus **Playwright** browser automation and bots on WhatsApp and Telegram.
@@ -125,7 +125,7 @@ I also work hands-on with the data-engineering side: **SQL (MySQL / MariaDB)** a
 ## 🗺️ My journey
 
 - **2018** — Started coding. Built Android apps and practiced logical programming and UI/UX design.
-- **2020** — Joined Cosmic Trading.
+- **2020** — Joined Cosmic Corporation.
 - **2023** — Co-founded Menev (menev.store).
 - **2024–2025** — Architected and shipped the full CosmicTRD ecosystem; led operations at Cosmic Bags.
 - **2026** — Founded Solustation; became co-owner & CEO of BetaBroad (Delivro); launched Skydrop; started Roasted Herbs and Nureyza.

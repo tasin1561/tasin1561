@@ -92,7 +92,7 @@ In **2023** I co-founded **[Menev](https://menev.store)**, a men's fashion brand
 
 ## 📊 Data & Business Analysis
 
-Data analysis is the other half of what I do. At Cosmic Trading I own **data analysis and business intelligence** — the reporting the business actually runs on.
+Data analysis is the other half of what I do. As business analyst at Cosmic Corporation (2023–2025) I owned **data analysis and business intelligence** — the reporting the business runs on.
 
 - 🔄 **ETL / data pipelines** — extracting, cleaning and modelling operational data from a **180+ table** MySQL / MariaDB system
 - 📊 **BI & reporting** — dashboards and decision support for a **16-member operations team** (Power BI, Streamlit, SQL)
@@ -189,7 +189,7 @@ I don't just build the product — I help run the business behind it. All of it 
 
 ```text
 2018  ──  Started coding — Android apps, logic & UI/UX
-2020  ──  Joined Cosmic Trading (part-time, alongside my studies)
+2020  ──  Joined Cosmic Corporation (part-time, alongside my studies)
 2023  ──  Co-founded Menev (menev.store) · HR, accounts & Meta ads at Cosmic
 2024  ──  Architected & shipped the full CosmicTRD ecosystem
 2026  ──  Founded Solustation · CEO of BetaBroad (Delivro) · launched Skydrop · shipped CosmicTRD WMS

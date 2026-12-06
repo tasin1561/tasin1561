@@ -46,6 +46,7 @@ I lead **Solustation** as founder and **BetaBroad** as co-owner & CEO. I served 
 | Product | Description | My role |
 | :-- | :-- | :-- |
 | **[skydrop.global](https://skydrop.global)** | Cross-border courier & COD fulfillment, Bangladesh ⇄ India. Five apps — landing, public tracking, seller app, white-label reseller portal, staff console — on a Turborepo monorepo (~113k lines of TypeScript) with a COD wallet & remittance ledger and Delhivery integration | Lead Developer & System Architect |
+| **[chinawholesale.com.bd](https://chinawholesale.com.bd)** | China-to-Bangladesh wholesale storefront: search 1688 products in English by keyword or photo, see prices in taka, and order at supplier minimums. Next.js, rebuilt from scratch | Sole developer · Solustation |
 | **[delivro.app](https://delivro.app)** | Server-side tracking SaaS for Bangladeshi sellers: Meta & TikTok Conversions API, free server-side GA4, and Purchase events sent when the courier confirms delivery. Laravel | Co-owner & CEO, BetaBroad · builder |
 | **[address.solustation.site](https://address.solustation.site)** | Indian address validation API — rates deliverability and fills missing pincode, post office, police station and district using ML, map data and the Claude API | Founder |
 | **[roastedherbs.store](https://roastedherbs.store)** | Herbal-tea brand — custom PHP store with a multilingual (English / বাংলা / हिन्दी) cash-on-delivery landing page | Founder |
@@ -63,7 +64,6 @@ I built this entire suite of platforms on my own. The source code is private (co
 | Platform | Description | My role |
 | :-- | :-- | :-- |
 | **[cosmictrd.io](https://cosmictrd.io)** | Customer portal — orders, multi-currency wallet, payments, tracking | Sole developer |
-| **ChinaWholesale** *(relaunching as chinawholesale.global)* | Next.js B2B wholesale storefront with 1688 sourcing — rebuilt from scratch | Sole developer |
 | **[dropship.cosmictrd.com](https://dropship.cosmictrd.com)** | Dropshipping platform with Shopify / WooCommerce integration | Sole developer |
 | **[formation.cosmictrd.com](https://formation.cosmictrd.com)** | US LLC / UK LTD business-formation service | Sole developer |
 | **[automation.cosmictrd.com](https://automation.cosmictrd.com)** | FBA prep & 3PL fulfillment platform | Sole developer |

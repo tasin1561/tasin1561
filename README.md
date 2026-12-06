@@ -24,6 +24,7 @@
   <a href="https://www.facebook.com/profile.php?id=61596911597412"><img src="https://img.shields.io/badge/Facebook-Solustation-1877F2?style=flat-square&logo=facebook&logoColor=white" alt="Solustation on Facebook" /></a>
   <a href="https://x.com/solustation"><img src="https://img.shields.io/badge/X-@solustation-000000?style=flat-square&logo=x&logoColor=white" alt="Solustation on X" /></a>
   <a href="https://www.youtube.com/@solustation"><img src="https://img.shields.io/badge/YouTube-@solustation-FF0000?style=flat-square&logo=youtube&logoColor=white" alt="Solustation on YouTube" /></a>
+  <a href="https://www.instagram.com/solustation.site/"><img src="https://img.shields.io/badge/Instagram-@solustation.site-E4405F?style=flat-square&logo=instagram&logoColor=white" alt="Solustation on Instagram" /></a>
 </p>
 
 <img src="https://img.shields.io/badge/Open_to-Full--time%20%C2%B7%20Freelance%20%C2%B7%20Agency%20partnerships-E85D2A?style=flat-square" alt="Open to work" />
@@ -81,6 +82,7 @@ Everything below is built and powered by Solustation.
 | Product | What it is | My role |
 | :-- | :-- | :-- |
 | 🚚 **[skydrop.global](https://skydrop.global)** | Cross-border courier & COD fulfillment, Bangladesh ⇄ India — landing, public tracking, client app, member-store portal, associate portal & staff console | Lead Developer & System Architect |
+| 🇨🇳 **[chinawholesale.com.bd](https://chinawholesale.com.bd)** | China-to-Bangladesh wholesale storefront — search 1688 products in English by keyword or photo, prices in taka, supplier minimums built in. Next.js, rebuilt from scratch | Sole developer · Solustation |
 | 🛍️ **Skydrop Retail** *(in development)* | Cross-border store — shop Indian marketplaces from Bangladesh, delivered to the door by Skydrop. Next.js + Laravel, Android & iOS apps planned | Builder · Solustation |
 | 📡 **[delivro.app](https://delivro.app)** | Server-side tracking SaaS for Bangladeshi sellers — Meta & TikTok Conversions API, server-side GA4, Purchase-on-delivery via courier status | Co-owner & CEO, BetaBroad · builder |
 | 📍 **[address.solustation.site](https://address.solustation.site)** | Indian address validation API — scores deliverability and fills missing pincode, post office, district (ML + maps + Claude API) | Founder |
@@ -116,7 +118,6 @@ Data analysis is the other half of what I do. As business analyst at Cosmic Corp
 | :-- | :-- |
 | 🛒 **[cosmictrd.io](https://cosmictrd.io)** | Customer portal — orders, multi-currency wallet, payments & tracking |
 | 🏭 **[wms.cosmictrd.io](https://wms.cosmictrd.io)** | CosmicTRD WMS — warehouse portal for China & Bangladesh inbound, outbound, QC and accounts, with role-based access, Lite / Full modes and a built-in assistant |
-| 🌏 **ChinaWholesale** *(relaunching as chinawholesale.global)* | Next.js B2B wholesale storefront with 1688 sourcing — rebuilt from scratch, linked to the cosmictrd.io order pipeline |
 | 📦 **[dropship.cosmictrd.com](https://dropship.cosmictrd.com)** | Full dropshipping platform with Shopify / WooCommerce integration |
 | 🎒 **[cosmicbags.com.bd](https://cosmicbags.com.bd)** | WordPress / WooCommerce bags store — built it; _COO & Business Development_ |
 | 🏛️ **[formation.cosmictrd.com](https://formation.cosmictrd.com)** | US LLC / UK LTD business-formation service |

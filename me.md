@@ -15,7 +15,7 @@ What sets my work apart isn't a single language or framework — it's the abilit
 
 ## 🛰️ Solustation
 
-**Solustation** is my own tech company — *one line, every venture a station.* It designs, builds, hosts and automates the websites, apps and internal tools for the businesses in my group, and offers the same to outside clients: **tech consulting, business automation, product builds and microservices.** Every product on this page is built and powered by Solustation.
+**Solustation** is my own tech company — *one line, every venture a station.* It designs, builds, hosts and automates the websites, apps and internal tools for the businesses in my group, and offers the same to outside clients: **tech consulting, business automation, product builds and microservices.** Every product on this page is built and powered by Solustation. Office: 3rd Floor, Ramzannessa Super Market, Pallabi, Mirpur 12, Dhaka 1216.
 
 ---
 

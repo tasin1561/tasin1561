@@ -1,6 +1,6 @@
 # 👤 About Me — Syed Talha Islam
 
-> **Founder of Solustation & [Menev](https://menev.store) · Co-owner & CEO of BetaBroad · Full-Stack Developer · Data & Business Analyst**
+> **Founder of Solustation · Co-founder of [Menev](https://menev.store) · Co-owner & CEO of BetaBroad · System Architect · Data & Business Analyst**
 > Dhaka, Bangladesh 🇧🇩 · islamsyedtalha@gmail.com
 
 ---
@@ -37,7 +37,7 @@ I've spent **8 months running Meta (Facebook/Instagram) ad campaigns**, managing
 I do **business analysis, business valuation, and P&L**, plus **business forecasting** and **data-driven problem-finding** — surfacing issues from the data and proposing actionable solutions.
 
 ### 🧭 Operations & Leadership
-I lead **Solustation** as founder and **BetaBroad** as co-owner & CEO. I served as **COO and Business Development lead at Cosmic Bags**, and I handle **accounting and operations** across the business. I founded and run **Menev**, **Roasted Herbs** and **Nureyza** myself.
+I lead **Solustation** as founder and **BetaBroad** as co-owner & CEO. I served as **COO and Business Development lead at Cosmic Bags**, and I handle **accounting and operations** across the business. I co-founded **Menev**, and I founded and run **Roasted Herbs** and **Nureyza** myself.
 
 ---
 
@@ -50,7 +50,7 @@ I lead **Solustation** as founder and **BetaBroad** as co-owner & CEO. I served 
 | **[address.solustation.site](https://address.solustation.site)** | Indian address validation API — rates deliverability and fills missing pincode, post office, police station and district using ML, map data and the Claude API | Founder |
 | **[roastedherbs.store](https://roastedherbs.store)** | Herbal-tea brand — custom PHP store with a multilingual (English / বাংলা / हिन्दी) cash-on-delivery landing page | Founder |
 | **[nureyza.store](https://nureyza.store)** | Pre-order fashion accessories brand — order-stage tracking, advance payments and a customer portal, in English and Bangla | Founder |
-| **[menev.store](https://menev.store)** | Men's fashion brand | **Founder** |
+| **[menev.store](https://menev.store)** | Men's fashion brand | **Co-founder** |
 
 ---
 
@@ -85,9 +85,9 @@ I built this entire suite of platforms on my own. The source code is private (co
 
 ---
 
-## 👔 Menev — my own brand
+## 👔 Menev — the brand I co-founded
 
-In **2023** I founded **[Menev](https://menev.store)**, a men's fashion brand. From product to storefront to operations, it's mine end-to-end — and it's where I get to be both the builder and the business owner.
+In **2023** I co-founded **[Menev](https://menev.store)**, a men's fashion brand. I help run it end to end, from product to storefront to operations — and it's where I get to be both the builder and a business owner.
 
 ---
 

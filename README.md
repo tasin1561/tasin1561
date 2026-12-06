@@ -84,9 +84,9 @@ Everything below is built and powered by Solustation.
 
 ---
 
-## 👔 Menev — my own brand
+## 👔 Menev — the brand I co-founded
 
-In **2023** I co-founded **[Menev](https://menev.store)**, a men's fashion brand. From product to storefront to operations, it's mine end-to-end — and it's where I get to be both the builder and the business owner.
+In **2023** I co-founded **[Menev](https://menev.store)**, a men's fashion brand. I help run it end to end, from product to storefront to operations — and it's where I get to be both the builder and a business owner.
 
 ---
 

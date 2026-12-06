@@ -14,6 +14,7 @@
 
 <!-- ============================  QUICK BADGES  ========================== -->
 <p>
+  <a href="https://www.linkedin.com/in/syedtalhaislam"><img src="https://img.shields.io/badge/LinkedIn-syedtalhaislam-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:islamsyedtalha@gmail.com"><img src="https://img.shields.io/badge/Email-islamsyedtalha@gmail.com-E85D2A?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
   <a href="https://wa.me/8801819912939"><img src="https://img.shields.io/badge/WhatsApp-%2B880%201819%20912939-25D366?style=flat-square&logo=whatsapp&logoColor=white" alt="WhatsApp" /></a>
   <img src="https://img.shields.io/badge/Dhaka,_Bangladesh-555555?style=flat-square&logo=googlemaps&logoColor=white" alt="Location" />
@@ -230,6 +231,7 @@ Now   ──  BSc in Data Science @ UIU  ·  scaling the group  ·  shipping dai
 I'm **open to full-time roles, freelance / contract work, and agency partnerships.**
 
 <p align="left">
+  <a href="https://www.linkedin.com/in/syedtalhaislam"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:islamsyedtalha@gmail.com"><img src="https://img.shields.io/badge/Email-islamsyedtalha@gmail.com-E85D2A?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
   <a href="https://wa.me/8801819912939"><img src="https://img.shields.io/badge/WhatsApp-Chat-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" /></a>
 </p>

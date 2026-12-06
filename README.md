@@ -145,34 +145,24 @@ Beyond modeling, I work hands-on with **SQL (MySQL/MariaDB)** and **ETL / data p
 
 ---
 
-## 🛠️ Tech & tools
+## 🛠️ How I build
+
+Everything I build is **vibe coded**: I design the architecture, the data model and the business rules, build through AI-assisted development, then review, test and run every system in production myself.
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,js,ts,php,mysql&theme=dark" alt="Languages" />
-<br/>
-<img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,laravel,tailwind,wordpress,flutter&theme=dark" alt="Frameworks & frontend" />
-<br/>
-<img src="https://skillicons.dev/icons?i=linux,git,cloudflare,nginx&theme=dark" alt="Infra & tooling" />
+<img src="https://skillicons.dev/icons?i=python,mysql,wordpress,cloudflare,linux&theme=dark" alt="Core tools" />
 
 </div>
 
-| Area | Tools & technologies |
+| Area | What I work with |
 | :-- | :-- |
-| **Languages** | Python · JavaScript · TypeScript · PHP · SQL |
-| **Backend & full-stack** | Node.js · React · Next.js · Laravel · REST APIs · webhooks · Tailwind CSS |
-| **Monorepos & apps** | Turborepo · pm2 · Caddy · Flutter |
-| **Design & UX** | UI/UX design · responsive, mobile-first interfaces · motion design |
-| **CMS & e-commerce** | WordPress / WooCommerce · custom PHP storefronts · Shopify integrations |
-| **Logistics integrations** | Delhivery · Shiprocket · Pathao · Steadfast · RedX · CarryBee |
-| **Databases & data engineering** | MySQL / MariaDB · ETL & data pipelines · data modeling |
-| **Data & ML** | Pandas · scikit-learn · DVC · Feast · River · Streamlit · Power BI |
-| **AI** | Claude API · LLM agents · ElevenLabs TTS · llama.cpp |
-| **Marketing & analytics** | Meta Pixel & Conversions API (CAPI) · TikTok Events API · GA4 · Google Tag Manager |
-| **Infra & DevOps** | Linux / VPS · Git · CI/CD · Cloudflare · Nginx · DigitalOcean · Akamai (Linode) |
-| **Automation** | Playwright browser automation · cron · bots (WhatsApp, Telegram) |
-| **Quality & security** | QA & testing · web-app security & hardening (Cloudflare WAF) |
-| **Workflow** | AI-augmented development (Claude Code) for rapid, reliable delivery |
+| **Building** | Vibe coding (AI-assisted development) · system architecture · full-stack web platforms |
+| **Data & ML** | Python · SQL · ETL & data pipelines · dashboards (Power BI, Streamlit) · machine learning |
+| **E-commerce & logistics** | Storefronts, wholesale & dropshipping · courier integrations (Delhivery, Shiprocket, Pathao, Steadfast) |
+| **Marketing & tracking** | Meta Ads · Meta Pixel & Conversions API · TikTok Events API · GA4 · Google Tag Manager |
+| **Infrastructure** | VPS hosting · Cloudflare · backups & security |
+| **Business** | Business analysis · HR · accounts · pricing & profitability |
 
 ---
 
@@ -186,7 +176,9 @@ I don't just build the product — I help run the business behind it.
 - 📈 **Business analysis & strategy** — business valuation, P&L, forecasting, and data-driven problem-finding & solutions
 - 📣 **Performance marketing & tracking** — managed **$32K+** in Meta ad spend; Meta Pixel & **Conversions API (CAPI)**, **GA4**, and **Google Tag Manager** integrations
 - 🎒 **COO & Business Development** — operations leadership at Cosmic Bags
-- 🧮 **Accounting & operations** — hands-on with the financial side
+- 🧮 **Accounts Manager** — Cosmic Corporation (2023–2025)
+- 🤝 **Human Resources** — hiring, onboarding and staff records at Cosmic Corporation (2023–2025)
+- 📣 **Digital Marketer (Meta Ads)** — Cosmic Bags (2023)
 - 🚀 **Founder** — Menev (2023), Roasted Herbs and Nureyza, run end-to-end
 
 ---

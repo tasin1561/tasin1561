@@ -71,7 +71,7 @@ I ship complete, production-grade systems fast — combining solid Python fundam
 **Solustation** is my own technology company — one line, every venture a station. It builds and runs the websites, apps and automation for the businesses in my group, and offers the same to clients: **tech consulting, business automation, product builds and microservices.**
 
 - 🌐 **[solustation.site](https://solustation.site)** — the company site, with a lead desk behind it
-- 📍 **Office** — 3rd Floor, Ramzannessa Super Market, Pallabi, Mirpur 12, Dhaka 1216
+- 📍 **Office** — Ramzannessa Super Market, Pallabi, Mirpur 12, Dhaka - 1216
 - 🧾 **Solustation Portal** — my back office: clients, invoices with private links and QR codes, payments, monthly costs, profit & loss, leads and domain renewals. Custom PHP + MySQL, PDF invoices generated on the server, and a built-in assistant that prepares the work and waits for my confirmation.
 
 Everything below is built and powered by Solustation.

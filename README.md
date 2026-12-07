@@ -25,6 +25,7 @@
   <a href="https://x.com/solustation"><img src="https://img.shields.io/badge/X-@solustation-000000?style=flat-square&logo=x&logoColor=white" alt="Solustation on X" /></a>
   <a href="https://www.youtube.com/@solustation"><img src="https://img.shields.io/badge/YouTube-@solustation-FF0000?style=flat-square&logo=youtube&logoColor=white" alt="Solustation on YouTube" /></a>
   <a href="https://www.instagram.com/solustation.site/"><img src="https://img.shields.io/badge/Instagram-@solustation.site-E4405F?style=flat-square&logo=instagram&logoColor=white" alt="Solustation on Instagram" /></a>
+  <a href="https://www.linkedin.com/company/solustation/"><img src="https://img.shields.io/badge/LinkedIn-Solustation-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="Solustation on LinkedIn" /></a>
 </p>
 
 <img src="https://img.shields.io/badge/Open_to-Full--time%20%C2%B7%20Freelance%20%C2%B7%20Agency%20partnerships-E85D2A?style=flat-square" alt="Open to work" />
